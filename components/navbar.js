@@ -91,8 +91,8 @@ class CustomNavbar extends HTMLElement {
         </button>
         <ul id="navMenu">
           <li><a href="#mission">Mission</a></li>
-          <li><a href="mailto:info@catchfake.com">Contact</a></li>
-        </ul>
+          <li>info@catchfake.com</li>
+</ul>
 </nav>
     `;
     this.shadowRoot.getElementById('menuBtn').addEventListener('click', () => {
