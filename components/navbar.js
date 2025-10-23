@@ -91,14 +91,11 @@ ul.active {
           li {
             padding: 0.75rem 0;
           }
-          .email-text {
-            display: inline;
+        .email-text {
+            display: inline !important;
             font-size: 0.9rem;
           }
-          .email-link i {
-            display: none !important;
-          }
-          nav {
+nav {
             padding: 1rem 5%;
           }
           ul {
