@@ -62,9 +62,18 @@ a {
           color: white;
           cursor: pointer;
         }
+        .email-item {
+          display: flex;
+          align-items: center;
+        }
+        .email-link {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
         @media (max-width: 768px) {
           ul {
-            display: none;
+display: none;
             flex-direction: column;
             position: absolute;
             top: 100%;
@@ -80,7 +89,13 @@ a {
           li {
             padding: 0.75rem 2rem;
           }
-          .menu-btn {
+          .email-text {
+            display: none;
+          }
+          .email-link i {
+            display: block !important;
+          }
+.menu-btn {
             display: block;
           }
         }
@@ -92,7 +107,12 @@ a {
         </button>
         <ul id="navMenu">
           <li><a href="#mission">Mission</a></li>
-          <li>info@catchfake.com</li>
+          <li class="email-item">
+            <a href="mailto:info@catchfake.com" class="email-link">
+              <i data-feather="mail"></i>
+              <span class="email-text">info@catchfake.com</span>
+            </a>
+          </li>
 </ul>
 </nav>
     `;

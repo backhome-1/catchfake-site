@@ -29,8 +29,13 @@ body {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
 }
+/* Email link in navbar */
+.email-link i {
+  width: 18px;
+  height: 18px;
+}
 
 /* Section spacing */
 section {
-    scroll-margin-top: 100px;
+scroll-margin-top: 100px;
 }
