@@ -29,8 +29,9 @@ class CustomNavbar extends HTMLElement {
           list-style: none;
           margin: 0;
           padding: 0;
+          white-space: nowrap;
         }
-        a {
+a {
           color: white;
           text-decoration: none;
           font-weight: 500;
