@@ -91,7 +91,7 @@ ul.active {
           li {
             padding: 0.75rem 0;
           }
-        .email-text {
+          .email-text {
             display: inline !important;
             font-size: 0.9rem;
           }
