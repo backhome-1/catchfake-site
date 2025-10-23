@@ -6,7 +6,7 @@ class CustomNavbar extends HTMLElement {
         nav {
           background: rgba(0, 0, 0, 0.9);
           backdrop-filter: blur(10px);
-          padding: 1.5rem 2rem;
+          padding: 1.5rem 5%;
           display: flex;
           justify-content: space-between;
           align-items: center;
@@ -15,8 +15,9 @@ class CustomNavbar extends HTMLElement {
           top: 0;
           z-index: 1000;
           border-bottom: 1px solid rgba(37, 99, 235, 0.2);
+          box-sizing: border-box;
         }
-        .logo {
+.logo {
           color: #2563eb;
           font-weight: 700;
           font-size: 1.5rem;
@@ -80,16 +81,17 @@ display: none;
             left: 0;
             width: 100%;
             background: rgba(0, 0, 0, 0.95);
-            padding: 1rem 0;
-            border-bottom: 1px solid rgba(37, 99, 235, 0.3);
-          }
-          ul.active {
+          padding: 1rem 5%;
+          border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+          box-sizing: border-box;
+        }
+ul.active {
             display: flex;
           }
           li {
-            padding: 0.75rem 2rem;
+            padding: 0.75rem 0;
           }
-          .email-text {
+.email-text {
             display: none;
           }
           .email-link i {
