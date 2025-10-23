@@ -91,11 +91,18 @@ ul.active {
           li {
             padding: 0.75rem 0;
           }
-.email-text {
-            display: none;
+          .email-text {
+            display: inline;
+            font-size: 0.9rem;
           }
           .email-link i {
-            display: block !important;
+            display: none !important;
+          }
+          nav {
+            padding: 1rem 5%;
+          }
+          ul {
+            gap: 1rem;
           }
 .menu-btn {
             display: block;

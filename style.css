@@ -34,8 +34,25 @@ body {
   width: 18px;
   height: 18px;
 }
-
 /* Section spacing */
 section {
-scroll-margin-top: 100px;
+  scroll-margin-top: 120px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  #hero h1 {
+    padding-top: 80px;
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  #hero p {
+    font-size: 1.1rem;
+  }
+  #mission, #process {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
 }
