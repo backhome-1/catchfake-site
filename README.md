@@ -1,10 +1,14 @@
 ---
-title: Fakesmasher Pro
-emoji: 🦀
-colorFrom: gray
-colorTo: gray
+title: Fakesmasher Pro 🚨
+colorFrom: purple
+colorTo: yellow
+emoji: 🐳
 sdk: static
 pinned: false
+tags:
+  - deepsite-v3
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+# Welcome to your new DeepSite project!
+This project was created with [DeepSite](https://huggingface.co/deepsite).
+      
